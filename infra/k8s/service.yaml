@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: calm-aarav-e988c11807-srv
+spec:
+  selector:
+    app: calm-aarav-e988c11807
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
